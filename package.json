@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "description": "Universal and programmatic package management (pnpm, bun, yarn, npm)",
-  "packageManager": "pnpm@11.22.0",
+  "packageManager": "pnpm@12.23.0",
   "scripts": {
     "build": "pnpm --recursive --if-present run build",
     "check": "pnpm --filter package-management run check",
